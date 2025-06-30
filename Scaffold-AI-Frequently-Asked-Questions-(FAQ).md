@@ -102,7 +102,7 @@ Yes.
 
 ### **My model download fails or access is denied.**
 - Check your Hugging Face token and model access permissions
-- Request access to gated models as described in the [Hugging Face Migration Guide](huggingface_migration_guide.md)
+- Request access to gated models as described in the migration guide.
 - Make sure you have internet connectivity
 
 ### **The UI isn't available yet. When will it launch?**
@@ -126,12 +126,5 @@ A pilot UI for querying and feedback is planned for the early testing phase.
 
 ## Quick Links
 
-- [README.md](../README.md)
-- [Local Setup Guide](local_setup_guide.md)
-- [Hugging Face Migration Guide](huggingface_migration_guide.md)
-- [Model Architecture Diagrams](model_architecture_diagrams.md)
-- [Model Summary](model_summary.md)
-- [Query System Test Report](query_system_test_report.md)
-- [Combined Words Analysis Report](../outputs/combined_words_analysis_report.txt)
 
 ---
